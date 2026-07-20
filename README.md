@@ -82,3 +82,5 @@ Send an email to abc@example.com saying I will be late.
 
 Gemini generates the email and the program sends it.
 
+***NOTE: This project was built as a learning exercise while exploring the Gemini API. AI coding assistants (primarily Claude) were used to help generate and explain portions of the implementation. The focus of the project was understanding API integration, tool/function calling, and the overall system design. ***
+
